@@ -73,7 +73,7 @@ const packages = [
     kind: "BOX" as const,
     priceCoins: 14,
     perks: [
-      "VIP Thunder: +30% de EXP y de Drop durante 15 días",
+      "VIP Thunder: +30% de EXP/SP, ×2 Drop (ítems de quest incluidos) y ×10 Spoil, 15 días",
       "Caja de Skins: una skin al azar (Rara 60%, Épica 30%, Legendaria 10%)",
       "Ahorrás 2 Coins: por separado suman 16",
     ],
