@@ -11,7 +11,7 @@ set -euo pipefail
 
 VPS="${VPS:-root@216.238.112.99}"
 KEY="${KEY:-$HOME/.ssh/id_ed25519_vps}"
-SSHO=(-o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=15 -o ServerAliveCountMax=20 -i "$KEY")
+SSHO=(-F /dev/null -o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=15 -o ServerAliveCountMax=20 -i "$KEY")
 REL="web-$(date +%Y%m%d-%H%M%S)"
 
 [ -f package.json ] && [ -d src/app ] || { echo "Corré esto desde la raíz del repo."; exit 1; }

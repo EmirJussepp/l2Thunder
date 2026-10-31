@@ -7,7 +7,7 @@ set -euo pipefail
 
 VPS="${VPS:-root@216.238.112.99}"
 KEY="${KEY:-$HOME/.ssh/id_ed25519_vps}"
-SSHO=(-o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=15 -i "$KEY")
+SSHO=(-F /dev/null -o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=15 -i "$KEY")
 TARGET="${1:-}"
 
 ssh "${SSHO[@]}" "$VPS" "TARGET='$TARGET' bash -s" <<'REMOTE'
