@@ -106,8 +106,9 @@ const packages = [
     priceCoins: 8,
     durationDays: 15,
     perks: [
-      "+30% de EXP durante 15 días",
-      "+30% de Drop durante 15 días",
+      "+30% de EXP y SP durante 15 días",
+      "×2 Drop de ítems (incluyendo ítems de quest)",
+      "×10 Spoil (chance y cantidad)",
     ],
     highlight: true,
   },
