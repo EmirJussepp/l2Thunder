@@ -12,7 +12,7 @@ export default function DonateTeaser() {
           Convertite en Fundador de L2Thunder
         </h2>
         <p className="max-w-xl text-muted">
-          Comprás Coins of Luck y los usás en lo que quieras: VIP (+30% de EXP/SP, ×2 de Drop y ×10 de Spoil durante 15 días) o la Caja de Skins (una skin al azar: Rara, Épica o Legendaria) — nunca vendemos daño ni items que te hagan invencible en PvP.
+          Comprás Coins of Luck y los usás en lo que quieras: VIP (+30% de EXP/SP y de Drop, ×10 de Spoil durante 15 días) o la Caja de Skins (una skin al azar: Rara, Épica o Legendaria) — nunca vendemos daño ni items que te hagan invencible en PvP.
         </p>
         <Link href="/donar" className="btn btn-primary btn-arrow">
           Ver beneficios de Fundador
