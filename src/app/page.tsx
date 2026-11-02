@@ -1,3 +1,6 @@
+// La home tiene NovedadesWidget que lee de la BD; con ISR se regenera en el VPS cada 5 minutos.
+export const revalidate = 300;
+
 import Hero from "@/components/Hero";
 import Vision from "@/components/Vision";
 import StagedOpening from "@/components/StagedOpening";
