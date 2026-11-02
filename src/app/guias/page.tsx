@@ -72,6 +72,13 @@ const guides = [
     text: "Fate’s Whisper y Mimir’s Elixir paso a paso: los cuatro raid bosses que vuelven cada 8 a 11 horas, el cuchillo, los 984 cristales y los ingredientes del elixir.",
   },
   {
+    href: "/guias/supplier-of-reagents",
+    level: "Misión repetible · Nivel 57+",
+    title: "Supplier of Reagents",
+    subtitle: "El único origen del Pure Silver",
+    text: "Cómo conseguir los ingredientes de los siete monstruos, las quince fórmulas de mezcla, las tres temperaturas y el camino exacto hasta el Pure Silver que necesitás para Mimir's Elixir.",
+  },
+  {
     href: "/guias/partes-de-recipe",
     level: "Guía de sistema · Nivel 68+",
     title: "Partes de Recipe",
