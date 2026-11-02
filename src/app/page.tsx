@@ -3,6 +3,7 @@ import Vision from "@/components/Vision";
 import StagedOpening from "@/components/StagedOpening";
 import Features from "@/components/Features";
 import PlaySteps from "@/components/PlaySteps";
+import NovedadesWidget from "@/components/NovedadesWidget";
 import DonateTeaser from "@/components/DonateTeaser";
 import SecurityTeaser from "@/components/SecurityTeaser";
 import ClassesTeaser from "@/components/ClassesTeaser";
@@ -17,6 +18,7 @@ export default function Home() {
       <StagedOpening />
       <Features />
       <PlaySteps />
+      <NovedadesWidget />
       <DonateTeaser />
       <SecurityTeaser />
       <ClassesTeaser />

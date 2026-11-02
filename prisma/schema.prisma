@@ -105,3 +105,16 @@ model VoteTicket {
 
   @@index([createdAt])
 }
+
+// Novedades del servidor: parches, eventos, cambios, avisos generales.
+// Se agregan con INSERT directo en la base de producción.
+model Novedad {
+  id        Int      @id @default(autoincrement())
+  titulo    String
+  cuerpo    String
+  tag       String   @default("General") // Parche | Evento | Servidor | General
+  publicado DateTime @default(now())
+  activo    Boolean  @default(true)
+
+  @@index([publicado])
+}
