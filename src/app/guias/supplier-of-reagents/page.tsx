@@ -23,17 +23,17 @@ const introStats = [
 // Formato de dos ítems: {item1, item2, split/1000, total/1000}
 // Si random < total → dropea; si además random < split → item1, sino item2
 const dropRows: [string, string, string, string][] = [
-  ["Platinum Tribe Shaman", "Wall of Argos", "Reagent Pouch 2", "68%"],
-  ["Platinum Tribe Shaman", "Wall of Argos", "Quicksilver", "32%"],
-  ["Platinum Guardian Shaman", "Wall of Argos", "Reagent Box", "48.6%"],
-  ["Hallate Maid", "Death Pass", "Reagent Pouch 1", "73%"],
-  ["Hallate Maid", "Death Pass", "Volcanic Ash", "19.8%"],
-  ["Hallate Guardian", "Death Pass", "Demon's Blood", "80.2%"],
-  ["Hallate Guardian", "Death Pass", "Moonstone Shard", "11.4%"],
-  ["Crendion", "Forsaken Plains", "Rotten Bone", "61.8%"],
-  ["Crendion", "Forsaken Plains", "Quicksilver", "38.2%"],
-  ["Lava Wyrm", "Dragon Valley", "Wyrm's Blood", "55.6%"],
-  ["Lava Wyrm", "Dragon Valley", "Lava Stone", "26.9%"],
+  ["Platinum Tribe Shaman", "Torre de la Insolencia", "Reagent Pouch 2", "68%"],
+  ["Platinum Tribe Shaman", "Torre de la Insolencia", "Quicksilver", "32%"],
+  ["Platinum Guardian Shaman", "Torre de la Insolencia", "Reagent Box", "48.6%"],
+  ["Hallate's Maid", "Torre de la Insolencia", "Reagent Pouch 1", "73%"],
+  ["Hallate's Maid", "Torre de la Insolencia", "Volcanic Ash", "19.8%"],
+  ["Hallate's Guardian", "Torre de la Insolencia", "Demon's Blood", "80.2%"],
+  ["Hallate's Guardian", "Torre de la Insolencia", "Moonstone Shard", "11.4%"],
+  ["Crendion", "Torre de la Insolencia", "Rotten Bone", "61.8%"],
+  ["Crendion", "Torre de la Insolencia", "Quicksilver", "38.2%"],
+  ["Lava Wyrm", "Blazing Swamp", "Wyrm's Blood", "55.6%"],
+  ["Lava Wyrm", "Blazing Swamp", "Lava Stone", "26.9%"],
   ["Hames Orc Shaman", "Blazing Swamp", "Reagent Pouch 3", "51.7%"],
 ];
 
@@ -256,10 +256,11 @@ export default function SupplierOfReagentsPage() {
               </p>
             </Callout>
 
-            <Callout title="Si falla, no perdés nada" variant="info">
+            <Callout title="Si falla, perdés los materiales" variant="warn">
               <p>
                 Cuando la mezcla no sale (temperatura Media o Alta), los ingredientes y el catalizador
-                se consumen igual. Calculá antes de elegir la temperatura cuánto margen tenés.
+                se consumen igual — no volvés a tenerlos. Calculá antes de elegir la temperatura
+                cuánto margen tenés para arriesgar.
               </p>
             </Callout>
           </GuideStep>
@@ -296,10 +297,10 @@ export default function SupplierOfReagentsPage() {
 
             <p>
               La mayor parte del grind está en juntar los{" "}
-              <strong className={strong}>Moonstone Shards</strong>: caen del Hallate Guardian al
+              <strong className={strong}>Moonstone Shards</strong>: caen del Hallate&apos;s Guardian al
               11.4%, así que necesitás en promedio unos 877 kills para tener los 100 que necesitás
               para un solo Pure Silver. El{" "}
-              <strong className={strong}>Volcanic Ash</strong> cae del Hallate Maid (19.8%), y el
+              <strong className={strong}>Volcanic Ash</strong> cae del Hallate&apos;s Maid (19.8%), y el
               <strong className={strong}> Quicksilver</strong> del Platinum Tribe Shaman (32%) o de
               Crendion (38.2%).
             </p>
