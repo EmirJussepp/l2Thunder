@@ -1,5 +1,6 @@
-// La home tiene NovedadesWidget que lee de la BD; con ISR se regenera en el VPS cada 5 minutos.
-export const revalidate = 300;
+// La home tiene NovedadesWidget que lee de la BD; force-dynamic para que siempre
+// renderice en el VPS con acceso a la base (Postgres local, sub-ms).
+export const dynamic = "force-dynamic";
 
 import Hero from "@/components/Hero";
 import Vision from "@/components/Vision";
