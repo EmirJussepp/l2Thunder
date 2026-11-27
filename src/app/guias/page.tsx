@@ -86,6 +86,13 @@ const guides = [
     text: "Dos misiones repetibles en Wall of Argos, cien piezas por entrega y un canje con Gimli: cómo juntar las Recipe Part y elegir la receta al 100% de tu arma.",
   },
   {
+    href: "/guias/isla-primigenia",
+    level: "Guía de zona · Nivel 75+",
+    title: "Isla Primigenia",
+    subtitle: "Las once armas de grado A y sus recetas al 100%",
+    text: "El bote desde Rune, las dos misiones repetibles de Dinn y Karakawei, las quince piezas por arma y los materiales que pide fabricarla.",
+  },
+  {
     href: "/guias/clases",
     level: "Guías de clase · Tercera clase",
     title: "Elegir clase",
