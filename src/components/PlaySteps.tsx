@@ -1,11 +1,12 @@
 import CharacterScene from "@/components/CharacterScene";
-import { CLIENT_MEGA_URL, CLIENT_URL, LAUNCHER_MEGA_URL, LAUNCHER_URL } from "@/lib/downloads";
+import { INSTALLER_URL, INSTALLER_ZIP_URL } from "@/lib/downloads";
 
 const steps = [
   {
     step: "1",
-    title: "Descargá el cliente y el launcher",
-    description: "Interlude completo (3.99 GB) + el launcher para conectarte al server.",
+    title: "Descargá L2 Thunder",
+    description:
+      "Un solo instalador: abrilo, tocá Instalar y se baja el juego completo, listo para jugar. ¿Ya lo tenés? Abrilo igual: encuentra tu carpeta y la pone al día. Si Windows avisa, tocá Más información y Ejecutar de todas formas.",
   },
   {
     step: "2",
@@ -47,35 +48,28 @@ export default function PlaySteps() {
                 {s.step === "1" && (
                   <div className="mt-4 flex flex-wrap gap-2">
                     <a
-                      href={CLIENT_URL}
+                      href={INSTALLER_URL}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-primary btn-sm"
                     >
-                      Descargar cliente (3.99 GB)
+                      Descargar L2 Thunder
                     </a>
                     <a
-                      href={LAUNCHER_URL}
+                      href={INSTALLER_ZIP_URL}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-ghost btn-sm"
                     >
-                      Descargar launcher
+                      Instalador en .zip
                     </a>
                   </div>
                 )}
 
                 {s.step === "1" && (
                   <p className="mt-3 text-xs text-muted">
-                    ¿Drive no te deja bajar? Probá con Mega:{" "}
-                    <a href={CLIENT_MEGA_URL} target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-border-soft underline-offset-4 transition hover:text-foreground">
-                      cliente
-                    </a>{" "}
-                    ·{" "}
-                    <a href={LAUNCHER_MEGA_URL} target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-border-soft underline-offset-4 transition hover:text-foreground">
-                      launcher
-                    </a>
-                    .
+                    ¿Problemas para descargar? Si el navegador o el antivirus no te deja bajar el
+                    instalador, descargá el .zip, descomprimilo y ejecutá L2Thunder.exe.
                   </p>
                 )}
               </div>
