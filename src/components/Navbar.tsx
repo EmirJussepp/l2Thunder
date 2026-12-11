@@ -98,7 +98,7 @@ export default function Navbar() {
       >
         <div className="flex w-full items-center justify-between px-6 py-5 sm:px-10">
           <Link href="/">
-            <Crest className="h-14 w-14" variant="solid" />
+            <Crest className="h-14 w-14" />
           </Link>
 
           <button
