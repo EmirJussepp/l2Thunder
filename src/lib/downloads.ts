@@ -8,5 +8,10 @@ const DRIVE_FOLDER_URL = "https://drive.google.com/drive/folders/1tm1lnz_Ty0ULe7
 export const CLIENT_URL = DRIVE_FOLDER_URL;
 export const LAUNCHER_URL = DRIVE_FOLDER_URL;
 
+// Instalador v3 (L2Thunder.exe): baja el cliente completo desde el patcher del VPS y se convierte en el launcher.
+// El .zip es el mismo exe, para cuando el navegador o el antivirus frenan la descarga del .exe.
+export const INSTALLER_URL = "https://l2thunder.online/parches/downloads/L2Thunder.exe";
+export const INSTALLER_ZIP_URL = "https://l2thunder.online/parches/downloads/L2Thunder.zip";
+
 export const CLIENT_MEGA_URL = "https://mega.nz/folder/Sz5nzajD#K0hgkoEwf3FJAFgOA0KXDg";
 export const LAUNCHER_MEGA_URL = "https://mega.nz/folder/y6BGkawQ#tZnUwfk4GWjz9CqtuXP8qw";

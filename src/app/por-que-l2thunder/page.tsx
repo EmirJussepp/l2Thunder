@@ -3,7 +3,7 @@ import Link from "next/link";
 import Crest from "@/components/Crest";
 import SectionHeader from "@/components/porque/SectionHeader";
 import ComparisonTable from "@/components/porque/ComparisonTable";
-import { CLIENT_MEGA_URL, CLIENT_URL, LAUNCHER_MEGA_URL, LAUNCHER_URL } from "@/lib/downloads";
+import { INSTALLER_URL, INSTALLER_ZIP_URL } from "@/lib/downloads";
 import LevelBands from "@/components/guias/LevelBands";
 import { RATES } from "@/lib/rates";
 import { LEVEL_BANDS, LEVEL_BANDS_CAPTION } from "@/lib/limites-de-nivel";
@@ -457,33 +457,26 @@ export default function PorQueL2ThunderPage() {
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
           <a
-            href={CLIENT_URL}
+            href={INSTALLER_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary"
           >
-            Descargar cliente (3.99 GB)
+            Descargar L2 Thunder
           </a>
           <a
-            href={LAUNCHER_URL}
+            href={INSTALLER_ZIP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-ghost"
           >
-            Descargar launcher
+            Instalador en .zip
           </a>
         </div>
 
         <p className="mt-4 text-xs text-muted">
-          ¿Drive no te deja bajar? Probá con Mega:{" "}
-          <a href={CLIENT_MEGA_URL} target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-border-soft underline-offset-4 transition hover:text-foreground">
-            cliente
-          </a>{" "}
-          ·{" "}
-          <a href={LAUNCHER_MEGA_URL} target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-border-soft underline-offset-4 transition hover:text-foreground">
-            launcher
-          </a>
-          .
+          ¿Problemas para descargar? Si el navegador o el antivirus no te deja bajar el instalador,
+          descargá el .zip, descomprimilo y ejecutá L2Thunder.exe.
         </p>
 
         <Link
